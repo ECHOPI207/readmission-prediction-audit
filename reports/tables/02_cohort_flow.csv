@@ -1,0 +1,3 @@
+step,rows_before,rows_removed,rows_after
+"Exclude expired / hospice discharges (IDs 11,13,14,19,20,21)",101766,2423,99343
+Exclude gender = Unknown/Invalid,99343,3,99340

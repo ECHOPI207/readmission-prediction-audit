@@ -1,0 +1,38 @@
+term,odds_ratio,ci_low,ci_high,p_value
+"C(age_band, Treatment('60-70'))[T.0-10]",0.249,0.08,0.772,1.61e-02
+"C(age_band, Treatment('60-70'))[T.10-20]",0.622,0.44,0.88,7.26e-03
+"C(age_band, Treatment('60-70'))[T.20-30]",1.045,0.875,1.249,6.24e-01
+"C(age_band, Treatment('60-70'))[T.30-40]",1.006,0.89,1.136,9.30e-01
+"C(age_band, Treatment('60-70'))[T.40-50]",0.941,0.865,1.024,1.60e-01
+"C(age_band, Treatment('60-70'))[T.50-60]",0.862,0.804,0.925,3.78e-05
+"C(age_band, Treatment('60-70'))[T.70-80]",1.032,0.973,1.094,2.95e-01
+"C(age_band, Treatment('60-70'))[T.80-90]",1.027,0.961,1.097,4.33e-01
+"C(age_band, Treatment('60-70'))[T.90-100]",0.956,0.837,1.092,5.06e-01
+C(gender)[T.Male],1.024,0.982,1.067,2.74e-01
+"C(admission_type, Treatment('Emergency'))[T.Elective]",0.927,0.873,0.983,1.19e-02
+"C(admission_type, Treatment('Emergency'))[T.Other/unknown]",0.938,0.874,1.006,7.39e-02
+"C(admission_type, Treatment('Emergency'))[T.Urgent]",0.969,0.917,1.023,2.56e-01
+"C(discharge_group, Treatment('Home'))[T.Home + home health]",1.214,1.138,1.294,3.74e-09
+"C(discharge_group, Treatment('Home'))[T.Left against medical advice]",1.456,1.151,1.842,1.73e-03
+"C(discharge_group, Treatment('Home'))[T.Other/unknown]",1.315,1.189,1.455,9.76e-08
+"C(discharge_group, Treatment('Home'))[T.SNF/ICF/long-term care]",1.457,1.369,1.55,2.69e-32
+"C(discharge_group, Treatment('Home'))[T.Transfer: hospital/rehab/other]",2.665,2.469,2.877,5.64e-139
+"C(A1C_result, Treatment('Not measured'))[T.>7]",0.888,0.796,0.99,3.30e-02
+"C(A1C_result, Treatment('Not measured'))[T.>8]",0.892,0.823,0.968,6.20e-03
+"C(A1C_result, Treatment('Not measured'))[T.Norm]",0.874,0.792,0.965,7.79e-03
+"C(change, Treatment('No'))[T.Ch]",1.06,1.016,1.106,7.59e-03
+"C(diag_1_group, Treatment('Circulatory'))[T.Diabetes]",1.102,1.015,1.197,2.09e-02
+"C(diag_1_group, Treatment('Circulatory'))[T.Digestive]",0.947,0.877,1.023,1.69e-01
+"C(diag_1_group, Treatment('Circulatory'))[T.Genitourinary]",0.931,0.844,1.028,1.58e-01
+"C(diag_1_group, Treatment('Circulatory'))[T.Injury/poisoning]",0.914,0.84,0.994,3.47e-02
+"C(diag_1_group, Treatment('Circulatory'))[T.Missing]",2.075,0.769,5.596,1.49e-01
+"C(diag_1_group, Treatment('Circulatory'))[T.Musculoskeletal]",0.813,0.731,0.904,1.38e-04
+"C(diag_1_group, Treatment('Circulatory'))[T.Neoplasms]",1.025,0.906,1.16,6.97e-01
+"C(diag_1_group, Treatment('Circulatory'))[T.Other]",0.971,0.912,1.034,3.60e-01
+"C(diag_1_group, Treatment('Circulatory'))[T.Respiratory]",0.841,0.785,0.901,9.31e-07
+time_in_hospital,1.009,1.001,1.017,2.47e-02
+number_inpatient,1.312,1.295,1.33,<1e-300
+number_emergency,1.036,1.011,1.062,4.39e-03
+number_outpatient,0.994,0.98,1.009,4.67e-01
+number_diagnoses,1.039,1.026,1.052,2.91e-09
+num_medications,1.005,1.002,1.008,4.29e-04

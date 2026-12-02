@@ -1,0 +1,15 @@
+group,icd9_range
+Circulatory,390-459.xx
+Circulatory,785.xx (symptom code)
+Diabetes,250-250.xx
+Digestive,520-579.xx
+Digestive,787.xx (symptom code)
+Genitourinary,580-629.xx
+Genitourinary,788.xx (symptom code)
+Injury/poisoning,800-999.xx
+Missing,'?' in source
+Musculoskeletal,710-739.xx
+Neoplasms,140-239.xx
+Other,all remaining codes incl. V and E codes
+Respiratory,460-519.xx
+Respiratory,786.xx (symptom code)

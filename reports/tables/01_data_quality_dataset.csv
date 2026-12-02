@@ -1,0 +1,10 @@
+check,value
+rows (encounters),101766
+columns,50
+duplicate rows,0
+duplicate encounter_id,0
+distinct patient_nbr,71518
+patients with >1 encounter,16773
+constant columns,"examide, citoglipton"
+'None' in A1Cresult (test not done),84748
+'None' in max_glu_serum (test not done),96420

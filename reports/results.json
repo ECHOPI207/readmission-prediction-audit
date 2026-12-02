@@ -1,0 +1,54 @@
+{
+  "raw_encounters": 101766,
+  "raw_patients": 71518,
+  "eligible_encounters": 99340,
+  "eligible_patients": 69987,
+  "readmit_30d_rate_pct": 11.39,
+  "first_encounter_rate_pct": 8.98,
+  "train_encounters": 79682,
+  "test_encounters": 19658,
+  "train_patients": 55989,
+  "test_patients": 13998,
+  "test_prevalence_pct": 11.06,
+  "accuracy_if_predict_all_no_pct": 88.94,
+  "models": [
+    {
+      "model": "Logistic regression",
+      "AUROC": 0.6578,
+      "AUPRC": 0.2048,
+      "Brier": 0.0948,
+      "threshold": 0.1433,
+      "share_flagged": 0.1968,
+      "recall_at_threshold": 0.3641,
+      "precision_at_threshold": 0.2048,
+      "accuracy_at_threshold": 0.7732,
+      "AUROC_ci": [
+        0.6436263284,
+        0.6713095938
+      ],
+      "AUPRC_ci": [
+        0.1878122007,
+        0.2258169923
+      ]
+    },
+    {
+      "model": "Gradient boosting",
+      "AUROC": 0.6693,
+      "AUPRC": 0.2243,
+      "Brier": 0.0939,
+      "threshold": 0.1507,
+      "share_flagged": 0.1954,
+      "recall_at_threshold": 0.372,
+      "precision_at_threshold": 0.2106,
+      "accuracy_at_threshold": 0.7763,
+      "AUROC_ci": [
+        0.6555791542,
+        0.6839109121
+      ],
+      "AUPRC_ci": [
+        0.2056790003,
+        0.2475567188
+      ]
+    }
+  ]
+}

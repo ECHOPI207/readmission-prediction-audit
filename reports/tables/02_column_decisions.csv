@@ -1,0 +1,5 @@
+column,decision,reason
+weight,dropped,~97% missing; imputation would be fabrication
+payer_code,dropped,"~40% missing; administrative, not a patient/encounter clinical factor"
+examide,dropped,constant (single value) - no information
+citoglipton,dropped,constant (single value) - no information
