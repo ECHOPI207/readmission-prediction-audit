@@ -25,10 +25,13 @@ python src/audit.py           # calibration / capacity / fairness audit -> merge
 ## Layout
 - `src/modeling.py` — patient-level split, pipelines, bootstrap CIs, permutation importance
 - `src/audit.py` — ECE, capture@capacity, lift, subgroup fairness (runs on the in-memory cleaned frame so numbers match exactly)
-- `src/statistics_tests.py` — adjusted association analysis shared with the analytics project
 - `MODEL_CARD.md` — intended use, limits, fairness findings
 
 ---
 
 **Author:** Mohamed Mostafa Mohamed — Health & Biomedical Informatics
 **Portfolio:** https://echopi207.github.io/biomedical-informatics-portfolio/
+
+## Shared cohort layer
+
+`src/cleaning.py`, `src/config.py`, `src/data_quality.py` and `src/download_data.py` are intentionally identical to the companion analytics repository: both projects analyse the same audited 99,340-encounter cohort. Everything analytical differs — this repository contains modelling (`src/modeling.py`) and the calibration/fairness audit (`src/audit.py`) only; adjusted association statistics live in [diabetes-readmission-analytics](https://github.com/ECHOPI207/diabetes-readmission-analytics).
