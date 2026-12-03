@@ -4,7 +4,6 @@
   "eligible_encounters": 99340,
   "eligible_patients": 69987,
   "readmit_30d_rate_pct": 11.39,
-  "first_encounter_rate_pct": 8.98,
   "train_encounters": 79682,
   "test_encounters": 19658,
   "train_patients": 55989,

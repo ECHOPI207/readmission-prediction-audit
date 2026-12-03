@@ -41,22 +41,6 @@ def _save(fig: plt.Figure, name: str) -> None:
     plt.close(fig)
 
 
-def rate_bar(rates: pd.DataFrame, overall_pct: float, title: str, xlabel: str, name: str) -> None:
-    """Readmission rate per level with 95% CI whiskers and an overall reference line."""
-    fig, ax = plt.subplots(figsize=(7, 4))
-    x = np.arange(len(rates))
-    err = [rates["rate_pct"] - rates["ci_low_pct"], rates["ci_high_pct"] - rates["rate_pct"]]
-    ax.bar(x, rates["rate_pct"], width=0.6, color=COLOR_PRIMARY)
-    ax.errorbar(x, rates["rate_pct"], yerr=err, fmt="none", ecolor=COLOR_TEXT,
-                elinewidth=1, capsize=3)
-    ax.axhline(overall_pct, color=COLOR_MUTED, linestyle="--", linewidth=1)
-    ax.text(-0.45, overall_pct, f"all patients {overall_pct:.1f}%", va="bottom",
-            ha="left", fontsize=8, color=COLOR_MUTED)
-    labels = [f"{lvl}\nn={n:,}" for lvl, n in zip(rates["level"], rates["encounters"])]
-    ax.set_xticks(x, labels, fontsize=8)
-    _style(ax, title, xlabel, "30-day readmission rate (%)")
-    _save(fig, name)
-
 
 def roc_pr_curves(y: np.ndarray, preds: dict[str, np.ndarray], prevalence: float) -> None:
     """Side-by-side ROC and precision-recall curves for both models."""

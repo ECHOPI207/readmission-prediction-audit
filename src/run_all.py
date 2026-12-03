@@ -1,4 +1,6 @@
-"""One-command pipeline: audit -> clean -> statistics -> models -> figures.
+"""One-command modelling pipeline: audit -> clean -> models -> figures.
+
+Descriptive statistics and adjusted odds ratios live in the companion repository (diabetes-readmission-analytics); this repository is prediction + audit only.
 
 Usage (from the project folder):  python src/run_all.py
 All numbers quoted in the README come from files this script writes to reports/.
@@ -14,18 +16,8 @@ import cleaning
 import data_quality
 import figures
 import modeling
-import statistics_tests as stats
 from config import CLEAN_FILE, PROCESSED_DIR, RAW_FILE, REPORTS_DIR, TABLES_DIR, TARGET
 
-RATE_FIGURES = {
-    "age_band": ("Readmission rises with age, peaking in the 80-90 band", "Age band (years)",
-                 "rate_by_age.png"),
-    "los_band": ("Readmission rises with length of stay up to 7-9 days", "Length of stay (days)",
-                 "rate_by_los.png"),
-    "prior_inpatient_band": ("Prior inpatient visits are the clearest risk signal",
-                             "Inpatient visits in the year before admission",
-                             "rate_by_prior_inpatient.png"),
-}
 
 
 def save(table: pd.DataFrame, name: str) -> None:
@@ -57,18 +49,6 @@ def audit_and_clean() -> tuple[pd.DataFrame, dict]:
                "readmit_30d_rate_pct": round(100 * clean[TARGET].mean(), 2)}
     return clean, summary
 
-
-def describe(clean: pd.DataFrame, summary: dict) -> None:
-    """Rates, chi-square tests, adjusted odds ratios and rate figures."""
-    first = stats.first_encounter_per_patient(clean)
-    summary["first_encounter_rate_pct"] = round(100 * first[TARGET].mean(), 2)
-    rates = pd.concat([stats.rate_table(first, f) for f in stats.DESCRIPTIVE_FACTORS])
-    save(rates, "03_rates_first_encounter.csv")
-    save(stats.chi_square_table(first), "03_chi_square_first_encounter.csv")
-    save(stats.adjusted_odds_ratios(clean), "03_adjusted_odds_ratios.csv")
-    for factor, (title, xlabel, fname) in RATE_FIGURES.items():
-        figures.rate_bar(rates[rates["factor"] == factor], summary["first_encounter_rate_pct"],
-                         title, xlabel, fname)
 
 
 def model(clean: pd.DataFrame, summary: dict) -> None:
@@ -106,7 +86,6 @@ def model(clean: pd.DataFrame, summary: dict) -> None:
 def main() -> None:
     """Run every stage and write reports/results.json."""
     clean, summary = audit_and_clean()
-    describe(clean, summary)
     model(clean, summary)
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
     (REPORTS_DIR / "results.json").write_text(json.dumps(summary, indent=2))
