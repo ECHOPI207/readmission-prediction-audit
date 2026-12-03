@@ -1,5 +1,7 @@
 # Readmission Prediction with Calibration & Fairness Audit
 
+[![CI](https://github.com/ECHOPI207/readmission-prediction-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/ECHOPI207/readmission-prediction-audit/actions/workflows/ci.yml)
+
 Who will be readmitted? A patient-level gradient-boosting model audited for calibration, capacity capture and subgroup fairness.
 
 ## What it does
