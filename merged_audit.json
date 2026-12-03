@@ -1,0 +1,134 @@
+{
+ "auroc": 0.6692667096641006,
+ "ece": 0.005526654477708873,
+ "capture20": 0.3797701149425287,
+ "precision20": 0.21012465021622997,
+ "lift10": 2.336583077418034,
+ "fairness": {
+  "gender": [
+   {
+    "group": "Female",
+    "n": 10545,
+    "prevalence": 0.1098,
+    "auc": 0.6713,
+    "flag_rate_top20": 0.2045
+   },
+   {
+    "group": "Male",
+    "n": 9113,
+    "prevalence": 0.1116,
+    "auc": 0.6671,
+    "flag_rate_top20": 0.1949
+   }
+  ],
+  "race": [
+   {
+    "group": "AfricanAmerican",
+    "n": 3682,
+    "prevalence": 0.1021,
+    "auc": 0.6667,
+    "flag_rate_top20": 0.2135
+   },
+   {
+    "group": "Asian",
+    "n": 114,
+    "prevalence": 0.0789,
+    "auc": 0.709,
+    "flag_rate_top20": 0.1491
+   },
+   {
+    "group": "Caucasian",
+    "n": 14650,
+    "prevalence": 0.1136,
+    "auc": 0.6671,
+    "flag_rate_top20": 0.1992
+   },
+   {
+    "group": "Hispanic",
+    "n": 447,
+    "prevalence": 0.1275,
+    "auc": 0.7526,
+    "flag_rate_top20": 0.2685
+   },
+   {
+    "group": "Other",
+    "n": 295,
+    "prevalence": 0.1288,
+    "auc": 0.6696,
+    "flag_rate_top20": 0.1593
+   },
+   {
+    "group": "Unknown",
+    "n": 470,
+    "prevalence": 0.066,
+    "auc": 0.6215,
+    "flag_rate_top20": 0.0915
+   }
+  ],
+  "age_band": [
+   {
+    "group": "10-20",
+    "n": 143,
+    "prevalence": 0.049,
+    "auc": 0.4674,
+    "flag_rate_top20": 0.1189
+   },
+   {
+    "group": "20-30",
+    "n": 270,
+    "prevalence": 0.0852,
+    "auc": 0.7222,
+    "flag_rate_top20": 0.1556
+   },
+   {
+    "group": "30-40",
+    "n": 694,
+    "prevalence": 0.1052,
+    "auc": 0.722,
+    "flag_rate_top20": 0.1744
+   },
+   {
+    "group": "40-50",
+    "n": 1880,
+    "prevalence": 0.1043,
+    "auc": 0.7172,
+    "flag_rate_top20": 0.1973
+   },
+   {
+    "group": "50-60",
+    "n": 3380,
+    "prevalence": 0.0979,
+    "auc": 0.7223,
+    "flag_rate_top20": 0.1669
+   },
+   {
+    "group": "60-70",
+    "n": 4341,
+    "prevalence": 0.103,
+    "auc": 0.6495,
+    "flag_rate_top20": 0.1822
+   },
+   {
+    "group": "70-80",
+    "n": 5125,
+    "prevalence": 0.1202,
+    "auc": 0.6414,
+    "flag_rate_top20": 0.2197
+   },
+   {
+    "group": "80-90",
+    "n": 3267,
+    "prevalence": 0.1279,
+    "auc": 0.6253,
+    "flag_rate_top20": 0.2406
+   },
+   {
+    "group": "90-100",
+    "n": 527,
+    "prevalence": 0.1214,
+    "auc": 0.6003,
+    "flag_rate_top20": 0.2163
+   }
+  ]
+ }
+}
