@@ -50,5 +50,8 @@ def test_model_card_exists():
     card = (ROOT / "MODEL_CARD.md").read_text()
     assert "Out of scope" in card and "0.669" in card
 
-def test_no_statistics_code_in_prediction_repo():
-    assert not (ROOT / "src/statistics_tests.py").exists()
+def test_pipeline_runs_both_halves():
+    """run_all.py must call the descriptive stage as well as the modelling stage."""
+    source = (ROOT / "src/run_all.py").read_text()
+    assert "describe(clean, summary)" in source
+    assert "model(clean, summary)" in source
